@@ -33,6 +33,7 @@ The main objectives of this project are to:
 7.	Which department is the most productive?
 8.	Which job title has the highest average salary?
 
+
 4. METHODOLOGY
    
 The project followed a data analysis process involving data collection, preparation, cleaning, analysis and visualization. The employee dataset was first reviewed to understand the variables available. The data was then prepared for analysis by separating the independent and dependent variables.
