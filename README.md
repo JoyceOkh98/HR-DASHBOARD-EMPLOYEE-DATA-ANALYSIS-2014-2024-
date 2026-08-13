@@ -23,7 +23,9 @@ The main objectives of this project are to:
 6.	Identify the most productive department.
 7.	Identify the highest-paid job title.
 8.	Provide useful insights that can support better HR decisions.
+
 3. RESEARCH QUESTIONS
+   
 1.	The project was guided by the following research questions:
 2.	Which department has the highest average salary?
 3.	Which age group takes the highest number of sick days?
@@ -32,7 +34,6 @@ The main objectives of this project are to:
 6.	Which department has the highest number of active and resigned employees?
 7.	Which department is the most productive?
 8.	Which job title has the highest average salary?
-
 
 4. METHODOLOGY
    
